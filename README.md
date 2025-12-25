@@ -3,7 +3,7 @@
 ## Overview
 
 **ImageQL** is a demonstration project that showcases the practical usage of
-**vector representations (embeddings)** — a foundational concept behind
+**vector representations (embeddings)** —> a foundational concept behind
 **Large Language Models (LLMs)** and modern AI systems.
 
 The project focuses on how unstructured data (images) can be transformed into
@@ -12,7 +12,7 @@ enabling intelligent retrieval and similarity-based reasoning.
 
 This reflects the same core principles used in:
 - Semantic search in LLMs
-- Retrieval-Augmented Generation (RAG)
+- Retrieval Augmented Generation (RAG)
 - Recommendation systems
 - Multimodal AI (text + image understanding)
 
