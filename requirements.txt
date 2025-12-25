@@ -1,0 +1,25 @@
+# Core
+numpy
+pandas
+
+# Image processing & ML
+opencv-python-headless<4.9
+tensorflow
+
+# Visualisation
+matplotlib<3.8
+
+# Cloud / utilities
+boto3
+
+# Jupyter & widgets
+ipython
+ipywidgets
+
+# SQL / SingleStore integration
+ipython-sql
+sqlalchemy
+singlestoredb
+
+# Misc
+requests
